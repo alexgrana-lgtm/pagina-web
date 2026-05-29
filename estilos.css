@@ -1,0 +1,123 @@
+p {
+   font-size: 20px;
+}
+body{
+    font-family: poppins;
+    margin: 0;
+    padding: 0;
+}
+li{
+    list-style: none;
+    margin-right: 25px;
+    color: white;
+}
+.primer-elemento{
+    color: rgb(248, 0, 41);
+
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.titular{
+    text-align: center;
+ margin-top: 200px;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+a{
+    text-decoration: none;  
+    color :white;  
+    font-size: 14px;
+    padding: 20px;
+    background: #5cb8ff;
+    padding: 20px 30px 20px 30px;
+
+}
+h1{
+    margin:0;
+    font-size: 60px;
+}
+h2{
+    margin:0;
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+header{
+    background: url(fondo3.jpg);
+    height: 100vh;
+    background-size: cover;
+    width: 100%;
+    color: white;
+}
+
+.contenedor{
+width: 90%;
+max-width: 1200px;
+margin: auto;
+}
+
+.foto-perfil{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-left: 40px;
+}
+/* Arranca seccion sobre mi */
+h3{
+   text-align: center;
+   margin-top: 60px;
+   font-weight: normal;
+}
+.contenedor-sobre-mi{
+    display: flex;
+    gap: 40px;
+   font-weight: center;;
+}
+.contenedor-parrafo-y-boton{
+    width: 75%;
+}
+.contenedor-parrafo-y-boton p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+.contenedor-parrafo-y-boton a{
+    display: inline-block;
+    margin-top: 20px;
+}
+.contenedor-servicio{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.servicio{
+    width: 30%;
+    margin: 1.66%;
+    padding: 38px;
+    border-radius: 10px;
+    color: white;
+    box-sizing: border-box;
+    text-align: center;
+}
+.violeta{
+    background: #666ace;
+}
+.celeste{
+    background: #40a8fa;
+}
+.servicio h4{
+    font-size: 25px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+.servicio img{
+   float: right;
+}
+.servicio p{
+    font-size: 16px;
+    height: 200px;
+}
